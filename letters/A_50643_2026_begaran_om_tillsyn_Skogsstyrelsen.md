@@ -1,50 +1,62 @@
-# Begäran om tillsyn och beslut om försiktighetsmått – avverkningsanmälan A 43645-2026
+# Begäran om tillsyn och beslut om försiktighetsmått – avverkningsanmälan A 50643-2026
 
 **Till:** Skogsstyrelsen, skogsstyrelsen@skogsstyrelsen.se (distrikt Östergötland)  
 **Kopia:** Länsstyrelsen Östergötland, ostergotland@lansstyrelsen.se  
-**Datum:** 2026-11-30  
+**Datum:** 2026-12-03  
 **Från:** [Förening/namn, organisationsnummer, adress, e-post, telefon]
 
 ## Ärendet
 
 | | |
 |---|---|
-| Avverkningsanmälan | **A 43645-2026** |
-| Kommun | NORRKÖPING |
-| Inkom till Skogsstyrelsen | 2026-10-21 |
-| Anmäld areal | 9 ha (Föryngringsavverkning, Normal skog) |
-| Områdets mittpunkt | N 6491726, E 562809 (SWEREF 99 TM); 58.56146, 16.07956 (WGS84) |
-| Status i öppna data | Brådskande: fristen går ut inom 14 dagar |
+| Avverkningsanmälan | **A 50643-2026** |
+| Kommun | VALDEMARSVIK |
+| Inkom till Skogsstyrelsen | 2026-11-30 |
+| Anmäld areal | 4.1 ha (Föryngringsavverkning, Normal skog) |
+| Områdets mittpunkt | N 6443101, E 593259 (SWEREF 99 TM); 58.11943, 16.5831 (WGS84) |
+| Status i öppna data | Fristen löper |
 
-Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2026-12-02 (2 dagar kvar).
+Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2027-01-11 (39 dagar kvar).
 
 ## Kända förekomster av fridlysta och rödlistade arter
 
-Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-11-30. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
+Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-12-03. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
 
 ### Inom det avverkningsanmälda området
 
 | Art | Svenskt namn | Rödlista 2025 | Skydd | Avstånd | Fynd | Senaste år |
 |---|---|---|---|---|---|---|
-| *Osmoderma eremita* | läderbagge | VU | 4 a § (bilaga 1 N/n, art- och habitatdirektivets bilaga IV) | inom området | 1 | 2016 |
+| *Dactylorhiza maculata* | fläcknycklar | LC | 8 § / 9 § (bilaga 2) | inom området | 1 | 2026 |
+| *Epipactis atrorubens* | purpurknipprot | LC | 8 § / 9 § (bilaga 2) | inom området | 7 | 2026 |
+| *Goodyera repens* | knärot | VU | 8 § / 9 § (bilaga 2) | inom området | 15 | 2025 |
+| *Pyrola chlorantha* | grönpyrola | LC | signalart (Skogsstyrelsen), ej fridlyst | inom området | 9 | 2026 |
+| *Artomyces pyxidatus* | kandelabersvamp | NT | rödlistad (ej fridlyst) | inom området | 2 | 2021 |
+| *Hydnellum aurantiacum* | orange taggsvamp | NT | rödlistad (ej fridlyst) | inom området | 9 | 2026 |
+| *Hydnellum caeruleum* | blå taggsvamp | NT | rödlistad (ej fridlyst) | inom området | 1 | 2019 |
+| *Hydnellum ferrugineum* | dropptaggsvamp | NT | rödlistad, signalart (ej fridlyst) | inom området | 3 | 2026 |
+| *Hydnellum suaveolens* | dofttaggsvamp | NT | rödlistad (ej fridlyst) | inom området | 3 | 2026 |
+| *Hypericum montanum* | bergjohannesört | NT | rödlistad (ej fridlyst) | inom området | 1 | 2020 |
+| *Chimaphila umbellata* | ryl | VU | rödlistad (ej fridlyst) | inom området | 18 | 2025 |
 
 ### Inom 150 meter utanför området (buffertzon)
 
 | Art | Svenskt namn | Rödlista 2025 | Skydd | Avstånd | Fynd | Senaste år |
 |---|---|---|---|---|---|---|
-| *Oxyporus corticola* | barkticka | LC | signalart (Skogsstyrelsen), ej fridlyst | inom 150 m | 1 | 2014 |
-| *Porodaedalea pini* | tallticka | NT | rödlistad (ej fridlyst) | inom 150 m | 4 | 2024 |
-| *Erinaceus europaeus* | igelkott | VU | rödlistad (ej fridlyst) | inom 150 m | 3 | 2025 |
+| *Hydnellum lundellii* | koppartaggsvamp | EN | rödlistad (ej fridlyst) | inom 50 m | 4 | 2023 |
+| *Hydnellum mirabile* | raggtaggsvamp | EN | rödlistad (ej fridlyst) | inom 50 m | 5 | 2023 |
+| *Hydnellum peckii* | skarp dropptaggsvamp | NT | rödlistad, signalart (ej fridlyst) | inom 50 m | 3 | 2021 |
+| *Phellinidium ferrugineofuscum* | ullticka | NT | rödlistad (ej fridlyst) | inom 150 m | 7 | 2026 |
+| *Albatrellus subrubescens* | lammticka | VU | rödlistad (ej fridlyst) | inom 150 m | 1 | 2026 |
 
-Karta över fynd i närområdet: https://www.gbif.org/occurrence/map?geometry=POLYGON((16.0696 58.5555,16.0896 58.5555,16.0896 58.5675,16.0696 58.5675,16.0696 58.5555))
+Karta över fynd i närområdet: https://www.gbif.org/occurrence/map?geometry=POLYGON((16.5731 58.1134,16.5931 58.1134,16.5931 58.1254,16.5731 58.1254,16.5731 58.1134))
 
 ## Skogliga naturvärden enligt öppna data
 
-- Nyckelbiotop (Skogsstyrelsen) överlappar 0 % av området.
-- Modellerad sannolikhet för skog med höga naturvärden (NVK Skog/HCVF, Naturvårdsverket): medel 26.8 av 100.
-- Ädellövskog (NMD 2023): 6 % av området; skog högre än 20 m: 81 %.
-- Närmaste Natura 2000-område: Borg (627 m). Närmaste naturreservat: Borgs ekhagar (627 m).
-- Skäl som utlöst bevakningen: art i bilaga IV inom området (4 a §); rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området; hög skog >= 20 m på 81 %.
+- Nyckelbiotop (Skogsstyrelsen) överlappar 2 % av området.
+- Modellerad sannolikhet för skog med höga naturvärden (NVK Skog/HCVF, Naturvårdsverket): medel 63.1 av 100.
+- Ädellövskog (NMD 2023): 0 % av området; skog högre än 20 m: 96 %.
+- Närmaste Natura 2000-område: Kattedal (4674 m). Närmaste naturreservat: Rögölsskogen (0 m).
+- Skäl som utlöst bevakningen: rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området; hög skog >= 20 m på 96 %.
 
 ## Rättslig grund
 
@@ -70,5 +82,5 @@ Vi står till förfogande med underlag och fältkunskap.
 [Kontaktuppgifter]
 
 ---
-*Utkast genererat automatiskt 2026-11-30 06:58 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261130), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
+*Utkast genererat automatiskt 2026-12-03 06:36 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261203), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
 
