@@ -2,7 +2,7 @@
 
 **Till:** Skogsstyrelsen, skogsstyrelsen@skogsstyrelsen.se (distrikt Östergötland)  
 **Kopia:** Länsstyrelsen Östergötland, ostergotland@lansstyrelsen.se  
-**Datum:** 2026-12-07  
+**Datum:** 2026-12-10  
 **Från:** [Förening/namn, organisationsnummer, adress, e-post, telefon]
 
 ## Ärendet
@@ -16,11 +16,11 @@
 | Områdets mittpunkt | N 6457322, E 567350 (SWEREF 99 TM); 58.25183, 16.14753 (WGS84) |
 | Status i öppna data | Brådskande: fristen går ut inom 14 dagar |
 
-Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2026-12-18 (11 dagar kvar).
+Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2026-12-18 (8 dagar kvar).
 
 ## Kända förekomster av fridlysta och rödlistade arter
 
-Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-12-07. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
+Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-12-10. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
 
 ### Inom det avverkningsanmälda området
 
@@ -30,7 +30,7 @@ Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koo
 | *Goodyera repens* | knärot | VU | 8 § / 9 § (bilaga 2) | inom området | 30 | 2025 |
 | *Dryocopus martius* | spillkråka | LC | 4 § (vilda fåglar), prioriterad art enligt Skogsstyrelsen 2026 | inom området | 5 | 2025 |
 | *Climacocystis borealis* | trådticka | LC | signalart (Skogsstyrelsen), ej fridlyst | inom området | 1 | 2025 |
-| *Hertelidea botryosa* | vedskivlav | NT | rödlistad (ej fridlyst) | inom området | 2 | 2025 |
+| *Hertelidea botryosa* | vedskivlav | NT | rödlistad (ej fridlyst) | inom området | 3 | 2026 |
 | *Porodaedalea pini* | tallticka | NT | rödlistad (ej fridlyst) | inom området | 9 | 2025 |
 
 ### Inom 150 meter utanför området (buffertzon)
@@ -71,5 +71,5 @@ Vi står till förfogande med underlag och fältkunskap.
 [Kontaktuppgifter]
 
 ---
-*Utkast genererat automatiskt 2026-12-07 07:10 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261207), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
+*Utkast genererat automatiskt 2026-12-10 06:43 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261210), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
 

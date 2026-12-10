@@ -1,57 +1,54 @@
-# Begäran om tillsyn och beslut om försiktighetsmått – avverkningsanmälan A 47309-2026
+# Begäran om tillsyn och beslut om försiktighetsmått – avverkningsanmälan A 52129-2026
 
 **Till:** Skogsstyrelsen, skogsstyrelsen@skogsstyrelsen.se (distrikt Östergötland)  
 **Kopia:** Länsstyrelsen Östergötland, ostergotland@lansstyrelsen.se  
-**Datum:** 2026-12-07  
+**Datum:** 2026-12-10  
 **Från:** [Förening/namn, organisationsnummer, adress, e-post, telefon]
 
 ## Ärendet
 
 | | |
 |---|---|
-| Avverkningsanmälan | **A 47309-2026** |
-| Kommun | KINDA |
-| Inkom till Skogsstyrelsen | 2026-11-12 |
-| Anmäld areal | 11.3 ha (Föryngringsavverkning, Normal skog) |
-| Områdets mittpunkt | N 6412956, E 537888 (SWEREF 99 TM); 57.85689, 15.63844 (WGS84) |
+| Avverkningsanmälan | **A 52129-2026** |
+| Kommun | LINKÖPING |
+| Inkom till Skogsstyrelsen | 2026-12-08 |
+| Anmäld areal | 1 ha (Föryngringsavverkning, Normal skog) |
+| Områdets mittpunkt | N 6469831, E 553069 (SWEREF 99 TM); 58.36612, 15.9071 (WGS84) |
 | Status i öppna data | Fristen löper |
 
-Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2026-12-24 (17 dagar kvar).
+Sexveckorsfristen enligt 12 kap. 6 § miljöbalken löper till och med 2027-01-19 (40 dagar kvar).
 
 ## Kända förekomster av fridlysta och rödlistade arter
 
-Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-12-07. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
+Uppgifterna nedan kommer från GBIF/Artportalen (fynd från 2006 och senare, koordinatosäkerhet högst 250 m) och har sammanställts 2026-12-10. Bevakningen är automatisk; varje fynd bör kontrolleras i Artportalen innan brevet skickas.
 
 ### Inom det avverkningsanmälda området
 
 | Art | Svenskt namn | Rödlista 2025 | Skydd | Avstånd | Fynd | Senaste år |
 |---|---|---|---|---|---|---|
-| *Lycopodium clavatum* | mattlummer | LC | 8 § / 9 § (bilaga 2) | inom området | 1 | 2026 |
-| *Dryocopus martius* | spillkråka | LC | 4 § (vilda fåglar), prioriterad art enligt Skogsstyrelsen 2026 | inom området | 2 | 2026 |
-| *Odontoschisma denudatum* | kornknutmossa | LC | signalart (Skogsstyrelsen), ej fridlyst | inom området | 1 | 2026 |
-| *Scolytus ratzeburgii* | björksplintborre | LC | signalart (Skogsstyrelsen), ej fridlyst | inom området | 1 | 2026 |
-| *Tomicus minor* | mindre märgborre | LC | signalart (Skogsstyrelsen), ej fridlyst | inom området | 1 | 2026 |
-| *Crossocalyx hellerianus* | vedtrappmossa | NT | rödlistad (ej fridlyst) | inom området | 1 | 2026 |
-| *Hertelidea botryosa* | vedskivlav | NT | rödlistad (ej fridlyst) | inom området | 8 | 2026 |
-| *Hydnellum ferrugineum* | dropptaggsvamp | NT | rödlistad, signalart (ej fridlyst) | inom området | 1 | 2026 |
-| *Porodaedalea pini* | tallticka | NT | rödlistad (ej fridlyst) | inom området | 1 | 2026 |
+| *Hepatica nobilis* | blåsippa | LC | 8 § / 9 § (bilaga 2) | inom området | 3 | 2026 |
+| *Goodyera repens* | knärot | VU | 8 § / 9 § (bilaga 2) | inom området | 35 | 2026 |
+| *Dryocopus martius* | spillkråka | LC | 4 § (vilda fåglar), prioriterad art enligt Skogsstyrelsen 2026 | inom området | 9 | 2026 |
+| *Porodaedalea pini* | tallticka | NT | rödlistad (ej fridlyst) | inom området | 7 | 2026 |
 
 ### Inom 150 meter utanför området (buffertzon)
 
 | Art | Svenskt namn | Rödlista 2025 | Skydd | Avstånd | Fynd | Senaste år |
 |---|---|---|---|---|---|---|
-| *Poecile montanus* | talltita | NT | 4 § (vilda fåglar), prioriterad art enligt Skogsstyrelsen 2026 | inom 150 m | 1 | 2026 |
-| *Plecotus auritus* | brunlångöra | NT | rödlistad (ej fridlyst) | inom 150 m | 1 | 2016 |
+| *Poecile palustris* | entita | NT | 4 § (vilda fåglar), prioriterad art enligt Skogsstyrelsen 2026 | inom 50 m | 1 | 2026 |
+| *Pyrola chlorantha* | grönpyrola | LC | signalart (Skogsstyrelsen), ej fridlyst | inom 50 m | 2 | 2026 |
+| *Alces alces* | älg | NT | rödlistad (ej fridlyst) | inom 150 m | 3 | 2026 |
+| *Hertelidea botryosa* | vedskivlav | NT | rödlistad (ej fridlyst) | inom 50 m | 4 | 2026 |
 
-Karta över fynd i närområdet: https://www.gbif.org/occurrence/map?geometry=POLYGON((15.6284 57.8509,15.6484 57.8509,15.6484 57.8629,15.6284 57.8629,15.6284 57.8509))
+Karta över fynd i närområdet: https://www.gbif.org/occurrence/map?geometry=POLYGON((15.8971 58.3601,15.9171 58.3601,15.9171 58.3721,15.8971 58.3721,15.8971 58.3601))
 
 ## Skogliga naturvärden enligt öppna data
 
 - Nyckelbiotop (Skogsstyrelsen) överlappar 0 % av området.
-- Modellerad sannolikhet för skog med höga naturvärden (NVK Skog/HCVF, Naturvårdsverket): medel 26.5 av 100.
-- Ädellövskog (NMD 2023): 0 % av området; skog högre än 20 m: 96 %.
-- Närmaste Natura 2000-område: Lönningehult (9763 m). Närmaste naturreservat: Klefsbergen (4179 m).
-- Skäl som utlöst bevakningen: allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom området (4 §); hög skog >= 20 m på 96 %.
+- Modellerad sannolikhet för skog med höga naturvärden (NVK Skog/HCVF, Naturvårdsverket): medel 16.8 av 100.
+- Ädellövskog (NMD 2023): 0 % av området; skog högre än 20 m: 90 %.
+- Närmaste Natura 2000-område: Fornborgen-Grävsten (1046 m). Närmaste naturreservat: Ytterby (3247 m).
+- Skäl som utlöst bevakningen: rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området (4 §); hotad art (CR/EN/VU) inom området; hög skog >= 20 m på 90 %.
 
 ## Rättslig grund
 
@@ -77,5 +74,5 @@ Vi står till förfogande med underlag och fältkunskap.
 [Kontaktuppgifter]
 
 ---
-*Utkast genererat automatiskt 2026-12-07 07:10 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261207), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
+*Utkast genererat automatiskt 2026-12-10 06:43 av bevakningen `260906_E_avverkning_watchdog` från Skogsstyrelsens öppna data (Skogsdataportalen, hämtat 20261210), GBIF (DOI 10.15468/dl.5gbu2g), Rödlistan 2025 (SLU Artdatabanken), NMD 2023 och NVK Skog (Naturvårdsverket). Kontrollera alla fynd i Artportalen och fastighetsuppgifter i Skogsstyrelsens karttjänst innan brevet skickas.*
 
