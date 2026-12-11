@@ -1,40 +1,40 @@
-# Dagens lista 2026-12-10 – avverkningsanmälningar i Östergötland som behöver bevakas
+# Dagens lista 2026-12-11 – avverkningsanmälningar i Östergötland som behöver bevakas
 
-Skogsstyrelsens data hämtade 20261210. 5693 anmälningar totalt, 5421 gällande och ej avverkade, 341 inom sexveckorsfristen, 26 nya sedan förra körningen.
+Skogsstyrelsens data hämtade 20261211. 5707 anmälningar totalt, 5435 gällande och ej avverkade, 348 inom sexveckorsfristen, 17 nya sedan förra körningen.
 
-912 objekt uppfyller minst ett kriterium för att artskydd/naturvärden behöver utredas (needs_survey): 51 inom fristen, 83 med nyligen passerad frist, 778 äldre.
+914 objekt uppfyller minst ett kriterium för att artskydd/naturvärden behöver utredas (needs_survey): 52 inom fristen, 84 med nyligen passerad frist, 778 äldre.
 
 | # | Tier | Ärende | Kommun | Frist | Poäng | Skäl | Arter inom området |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | A 51795-2026 | KINDA | 39 d kvar | 166.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom området (6/8 §); | Hepatica nobilis (blåsippa, LC, fridlyst, 2026); Goodyera repens (knärot, VU, fridlyst, 2026); Arthonia vinosa (rostfläc |
-| 2 | 1 | A 45992-2026 | KINDA | 4 d kvar | 125.6 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
-| 3 | 1 | A 46397-2026 | ÅTVIDABERG | 8 d kvar | 121.7 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
-| 4 | 1 | A 50643-2026 | VALDEMARSVIK | 32 d kvar | 119.1 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området;  | Dactylorhiza maculata (fläcknycklar, LC, fridlyst, 2026); Epipactis atrorubens (purpurknipprot, LC, fridlyst, 2026); Goo |
-| 5 | 1 | A 52129-2026 | LINKÖPING | 40 d kvar | 119.1 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Hepatica nobilis (blåsippa, LC, fridlyst, 2026); Goodyera repens (knärot, VU, fridlyst, 2026); Dryocopus martius (spillk |
-| 6 | 1 | A 46358-2026 | ÅTVIDABERG | 8 d kvar | 118.6 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Hepatica nobilis (blåsippa, LC, fridlyst, 2025); Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillk |
-| 7 | 1 | A 46075-2026 | ÅTVIDABERG | 6 d kvar | 111.3 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Glaucidium passerin |
-| 8 | 1 | A 47143-2026 | ÅTVIDABERG | 13 d kvar | 104.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
-| 9 | 1 | A 47149-2026 | ÅTVIDABERG | 13 d kvar | 104.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
-| 10 | 1 | A 45727-2026 | KINDA | 5 d kvar | 102.3 | hotad art (CR/EN/VU) inom området; nyckelbiotop överlappar; hög skoglig naturvärdessannoli | Ulmus glabra (skogsalm, EN, 2022); Daphne mezereum (tibast, LC, 2022); Chrysosplenium alternifolium (gullpudra, NT, 2022 |
-| 11 | 1 | A 50032-2026 | KINDA | 28 d kvar | 96.1 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
-| 12 | 1 | A 51896-2026 | NORRKÖPING | 39 d kvar | 96 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
-| 13 | 1 | A 46470-2026 | LINKÖPING | 7 d kvar | 91.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom 150 m (4  | Lucanus cervus (ekoxe, LC, fridlyst, 2024) |
-| 14 | 1 | A 47309-2026 | KINDA | 14 d kvar | 90.3 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Lycopodium clavatum (mattlummer, LC, fridlyst, 2026); Dryocopus martius (spillkråka, LC, prio. fågel, 2026); Odontoschis |
-| 15 | 1 | A 46039-2026 | NORRKÖPING | 4 d kvar | 79.4 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom | Hepatica nobilis (blåsippa, LC, fridlyst, 2026) |
-| 16 | 1 | A 47009-2026 | BOXHOLM | 11 d kvar | 77.5 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu | Polygala vulgaris (jungfrulin, NT, 2015) |
-| 17 | 1 | A 50888-2026 | LINKÖPING | 33 d kvar | 73.4 | prioriterad fågelart inom 150 m (4 §); hög skoglig naturvärdessannolikhet (HCVF 75); hög s | Actaea spicata (svart trolldruva, LC, 2022); Alleniella complanata (platt fjädermossa, LC, 2022); Antitrichia curtipendu |
-| 18 | 1 | A 46912-2026 | MOTALA | 12 d kvar | 73.3 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området;  | Pulsatilla vernalis (mosippa, EN, fridlyst, 2024) |
-| 19 | 1 | A 46382-2026 | LINKÖPING | 7 d kvar | 72.3 | hög skoglig naturvärdessannolikhet (HCVF 88); ädellövskog 34 %; hög skog >= 20 m på 73 %;  |  |
-| 20 | 1 | A 45648-2026 | FINSPÅNG | 4 d kvar | 68.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
-| 21 | 1 | A 47329-2026 | KINDA | 14 d kvar | 68 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 95 % | Poecile montanus (talltita, NT, prio. fågel, 2026); Hertelidea botryosa (vedskivlav, NT, 2026) |
-| 22 | 1 | A 48145-2026 | ÖDESHÖG | 18 d kvar | 63.3 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Poecile montanus (talltita, NT, prio. fågel, 2026) |
-| 23 | 1 | A 50753-2026 | VALDEMARSVIK | 32 d kvar | 62.5 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); hög skoglig naturvärdessa |  |
-| 24 | 1 | A 50999-2026 | FINSPÅNG | 33 d kvar | 61.6 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Hepatica nobilis (blåsippa, LC, fridlyst, 2019); Emberiza schoeniclus (sävsparv, LC, prio. fågel, 2025); Leucobryum glau |
-| 25 | 1 | A 52329-2026 | VALDEMARSVIK | 41 d kvar | 59.1 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
-| 26 | 1 | A 52162-2026 | KINDA | 40 d kvar | 58.1 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 96 % | Pernis apivorus (bivråk, NT, prio. fågel, 2022) |
-| 27 | 1 | A 46486-2026 | LINKÖPING | 7 d kvar | 58 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
-| 28 | 1 | A 45510-2026 | FINSPÅNG | 4 d kvar | 57.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
-| 29 | 1 | A 50646-2026 | VALDEMARSVIK | 32 d kvar | 57.5 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 96 % | Dryocopus martius (spillkråka, LC, prio. fågel, 2026); Meruliopsis taxicola (blodticka, LC, 2026) |
-| 30 | 1 | A 50394-2026 | LINKÖPING | 29 d kvar | 56.4 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 98 % | Dryocopus martius (spillkråka, LC, prio. fågel, 2021); Poecile montanus (talltita, NT, prio. fågel, 2021); Matteuccia st |
+| 1 | 1 | A 51795-2026 | KINDA | 38 d kvar | 166.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom området (6/8 §); | Hepatica nobilis (blåsippa, LC, fridlyst, 2026); Goodyera repens (knärot, VU, fridlyst, 2026); Arthonia vinosa (rostfläc |
+| 2 | 1 | A 45992-2026 | KINDA | 3 d kvar | 125.6 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
+| 3 | 1 | A 46397-2026 | ÅTVIDABERG | 7 d kvar | 121.7 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
+| 4 | 1 | A 50643-2026 | VALDEMARSVIK | 31 d kvar | 119.1 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området;  | Dactylorhiza maculata (fläcknycklar, LC, fridlyst, 2026); Epipactis atrorubens (purpurknipprot, LC, fridlyst, 2026); Goo |
+| 5 | 1 | A 52129-2026 | LINKÖPING | 39 d kvar | 119.1 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Hepatica nobilis (blåsippa, LC, fridlyst, 2026); Goodyera repens (knärot, VU, fridlyst, 2026); Dryocopus martius (spillk |
+| 6 | 1 | A 46358-2026 | ÅTVIDABERG | 7 d kvar | 118.6 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Hepatica nobilis (blåsippa, LC, fridlyst, 2025); Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillk |
+| 7 | 1 | A 46075-2026 | ÅTVIDABERG | 5 d kvar | 111.3 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Glaucidium passerin |
+| 8 | 1 | A 47143-2026 | ÅTVIDABERG | 12 d kvar | 104.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
+| 9 | 1 | A 47149-2026 | ÅTVIDABERG | 12 d kvar | 104.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom området ( | Goodyera repens (knärot, VU, fridlyst, 2025); Dryocopus martius (spillkråka, LC, prio. fågel, 2025); Poecile montanus (t |
+| 10 | 1 | A 45727-2026 | KINDA | 4 d kvar | 102.3 | hotad art (CR/EN/VU) inom området; nyckelbiotop överlappar; hög skoglig naturvärdessannoli | Ulmus glabra (skogsalm, EN, 2022); Daphne mezereum (tibast, LC, 2022); Chrysosplenium alternifolium (gullpudra, NT, 2022 |
+| 11 | 1 | A 50032-2026 | KINDA | 27 d kvar | 96.1 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
+| 12 | 1 | A 51896-2026 | NORRKÖPING | 38 d kvar | 96 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
+| 13 | 1 | A 46470-2026 | LINKÖPING | 6 d kvar | 91.8 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); prioriterad fågelart inom 150 m (4  | Lucanus cervus (ekoxe, LC, fridlyst, 2024) |
+| 14 | 1 | A 47309-2026 | KINDA | 13 d kvar | 90.3 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Lycopodium clavatum (mattlummer, LC, fridlyst, 2026); Dryocopus martius (spillkråka, LC, prio. fågel, 2026); Odontoschis |
+| 15 | 1 | A 46039-2026 | NORRKÖPING | 3 d kvar | 79.4 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom | Hepatica nobilis (blåsippa, LC, fridlyst, 2026) |
+| 16 | 1 | A 47009-2026 | BOXHOLM | 10 d kvar | 77.5 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu | Polygala vulgaris (jungfrulin, NT, 2015) |
+| 17 | 1 | A 50888-2026 | LINKÖPING | 32 d kvar | 73.4 | prioriterad fågelart inom 150 m (4 §); hög skoglig naturvärdessannolikhet (HCVF 75); hög s | Actaea spicata (svart trolldruva, LC, 2022); Alleniella complanata (platt fjädermossa, LC, 2022); Antitrichia curtipendu |
+| 18 | 1 | A 46912-2026 | MOTALA | 11 d kvar | 73.3 | rödlistad/bilaga IV-fridlyst art inom området (6/8 §); hotad art (CR/EN/VU) inom området;  | Pulsatilla vernalis (mosippa, EN, fridlyst, 2024) |
+| 19 | 1 | A 46382-2026 | LINKÖPING | 6 d kvar | 72.3 | hög skoglig naturvärdessannolikhet (HCVF 88); ädellövskog 34 %; hög skog >= 20 m på 73 %;  |  |
+| 20 | 1 | A 45648-2026 | FINSPÅNG | 3 d kvar | 68.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
+| 21 | 1 | A 47329-2026 | KINDA | 13 d kvar | 68 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 95 % | Poecile montanus (talltita, NT, prio. fågel, 2026); Hertelidea botryosa (vedskivlav, NT, 2026) |
+| 22 | 1 | A 48145-2026 | ÖDESHÖG | 17 d kvar | 63.3 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Poecile montanus (talltita, NT, prio. fågel, 2026) |
+| 23 | 1 | A 50753-2026 | VALDEMARSVIK | 31 d kvar | 62.5 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); hög skoglig naturvärdessa |  |
+| 24 | 1 | A 50999-2026 | FINSPÅNG | 32 d kvar | 61.6 | allmän fridlyst art (t.ex. orkidé) inom 150 m, ej utlösande; prioriterad fågelart inom omr | Hepatica nobilis (blåsippa, LC, fridlyst, 2019); Emberiza schoeniclus (sävsparv, LC, prio. fågel, 2025); Leucobryum glau |
+| 25 | 1 | A 52329-2026 | VALDEMARSVIK | 40 d kvar | 59.1 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
+| 26 | 1 | A 52162-2026 | KINDA | 39 d kvar | 58.1 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 96 % | Pernis apivorus (bivråk, NT, prio. fågel, 2022) |
+| 27 | 1 | A 46486-2026 | LINKÖPING | 6 d kvar | 58 | rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, buffertzon); prioriterad fågelart inom |  |
+| 28 | 1 | A 45510-2026 | FINSPÅNG | 3 d kvar | 57.9 | art i bilaga IV inom 150 m (4 a §); rödlistad/bilaga IV-fridlyst art inom 150 m (6/8 §, bu |  |
+| 29 | 1 | A 50646-2026 | VALDEMARSVIK | 31 d kvar | 57.5 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 96 % | Dryocopus martius (spillkråka, LC, prio. fågel, 2026); Meruliopsis taxicola (blodticka, LC, 2026) |
+| 30 | 1 | A 50394-2026 | LINKÖPING | 28 d kvar | 56.4 | prioriterad fågelart inom området (4 §); hög skog >= 20 m på 98 % | Dryocopus martius (spillkråka, LC, prio. fågel, 2021); Poecile montanus (talltita, NT, prio. fågel, 2021); Matteuccia st |
 
 Brevutkast för de 12 högst prioriterade finns i `letters/` (se letters_index.csv).
